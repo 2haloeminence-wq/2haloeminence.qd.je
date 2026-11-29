@@ -38,16 +38,16 @@
     "acento": "#e6e6e6"
   },
   "acceso": {
-    "activo": false,
-    "salt": "",
-    "hash": ""
+    "activo": true,
+    "salt": "Xjf4rACDafHsqVYVedfPOw==",
+    "hash": "Wj3wjL7dQR6+poyLnJChHJEW/3Yczek5jz7dW4eg0e0="
   },
   "handycamClave": {
     "activo": true,
     "salt": "U2FGpZrmb6DIZO6zFMbjIA==",
     "hash": "PlF/1smrZqPNkKTvxXfbxvAR8zmc2VMPOmxo3aZZrrw=",
-    "iv": "jMSJelgsOnOrXL1r",
-    "datos": "Qzrcr5UXrGqEOde4eh8izQkO0pmpZxE+z5J0hARtr0WuzUipUXfR7WaDsNU8mwMupPewkKew6gixpwAwRB/TwrfYVMhWl0EdPij0z2ss2QH79k9jSDe8nigY8Gzmp+Q89IeZNUn+nprSRuZqKTxbqOUHboY3rz4Xv9bLWtFvzivP6fIVx/Hs+/IYodOivtni52vaWo1s5pVER7iaRH1XmwULCPMT8L6r47siK3e/og==",
+    "iv": "JJrZjW6OgwKu6JGB",
+    "datos": "aO3n/dAbFRxbFQ37jLSXuzOKAlAIyX3kRVZBw7F3GUnIi5NDDvbTze41m/SEGReV24TE/zOOi7qr31pH22m+1F2XvceJWFDPXrcochg4BmSgQsUoBgKTK6NlwtwHL39FA2vznD/6r8eWNe3LWbjvWLVnuxuLeh+9Psc2QvRolVjpvf7dh2N6171t90j1KBkf1ez9GmANmAOC9tLMDWzM7tWfWsbLEYzbicQv+3FGBA==",
     "estilo": "normal"
   },
   "clave": {
