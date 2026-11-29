@@ -38,16 +38,16 @@
     "acento": "#e6e6e6"
   },
   "acceso": {
-    "activo": true,
-    "salt": "Xjf4rACDafHsqVYVedfPOw==",
-    "hash": "Wj3wjL7dQR6+poyLnJChHJEW/3Yczek5jz7dW4eg0e0="
+    "activo": false,
+    "salt": "",
+    "hash": ""
   },
   "handycamClave": {
     "activo": true,
     "salt": "U2FGpZrmb6DIZO6zFMbjIA==",
     "hash": "PlF/1smrZqPNkKTvxXfbxvAR8zmc2VMPOmxo3aZZrrw=",
-    "iv": "JJrZjW6OgwKu6JGB",
-    "datos": "aO3n/dAbFRxbFQ37jLSXuzOKAlAIyX3kRVZBw7F3GUnIi5NDDvbTze41m/SEGReV24TE/zOOi7qr31pH22m+1F2XvceJWFDPXrcochg4BmSgQsUoBgKTK6NlwtwHL39FA2vznD/6r8eWNe3LWbjvWLVnuxuLeh+9Psc2QvRolVjpvf7dh2N6171t90j1KBkf1ez9GmANmAOC9tLMDWzM7tWfWsbLEYzbicQv+3FGBA==",
+    "iv": "LWKAMrA5UCNujwpF",
+    "datos": "ZzbdEwCFqkQH/leV4UyJB/NEzTnrsRjnl1/DZjOv4+mC6eUTXXGPLF6OrNN69Chkthi5kzQVY5wwIYulF6qkryak9sVB0HXXCSArW+5HLsWsp8Rd+BuT4djGg4CUQAFtDi6OaSjMp9vOWnvpwdazkprBIeOlVk1sIATSdKjMXkad4ych01ElESqbAE3RWcdVAGP/jPKrMmKAPEhEWQ9HI9MZKlGKI0Sd9xsg8Sy3gg==",
     "estilo": "normal"
   },
   "clave": {
@@ -286,8 +286,8 @@
     {
       "id": "sshg9ek",
       "archivo": "stickers/mw6cmk3y-removebg-preview.png",
-      "x": 74.42708333333336,
-      "y": 55.25762355415353,
+      "x": 72.91666666666669,
+      "y": 64.30073606729759,
       "ancho": 67,
       "rotacion": 0,
       "modo": "arrastrar",
