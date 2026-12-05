@@ -12,6 +12,7 @@
     "hcClaveBoton": "unlock",
     "hcClaveError": "wrong key",
     "hcClavePh": "password",
+    "carpetaClaveTitulo": "unlock {nombre}",
     "pie": ""
   },
   "perfil": {
@@ -46,8 +47,8 @@
     "activo": true,
     "salt": "U2FGpZrmb6DIZO6zFMbjIA==",
     "hash": "PlF/1smrZqPNkKTvxXfbxvAR8zmc2VMPOmxo3aZZrrw=",
-    "iv": "Ey+ExQ9zwdT7gL4a",
-    "datos": "euw9tHMm9JdHvakkdekJnH+g9iKOy2D8so+F+G9spZcuGWcp4JynpndTj22VrFt/qE0Vyd78fdCFQjsvDwKa+ruziXMZw73oUQAWiXoMa4b/E9ePf5s/PsWhDSAq+uS3QpWT+xCHN6Za0wx7uDxhduvzm9s1/KcOWG1VINoVkhpaUamxm9Wl+wRNdKY4pyiBdC+pFwA0okLkxHw/jchjLbcTe2Vbz6104tZzrZ9E0A==",
+    "iv": "D4TxbN65Lad3NUGw",
+    "datos": "WvBs0p7VxFL3ndYJyRfHL8C3PgbR0fs9Eb/cMBN+uorWthuf5fEqlM2OsSY6vpnLouIEJjzAhpXRWVlCR3Dsv95+SRaz/vTg0gW5kUUjoD+S5OZEc/YL5P34rthG0f+11jZAjGamzrdUQlLTbVQE+b6HBc6r4P7hTNiKHjKyCaL/DvqmC//T/vRerapUgmn3jTJj7HOTv6vvRCA34UxqhLUqSucrrsomOkwqoTJUuw==",
     "estilo": "normal"
   },
   "clave": {
